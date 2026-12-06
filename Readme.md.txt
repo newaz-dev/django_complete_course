@@ -1,1 +1,0 @@
-Welcome to our learning platform, This is our first Django class learning. I hope we will be enjoying till the end of this session.
