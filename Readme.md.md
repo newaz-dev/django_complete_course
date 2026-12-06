@@ -18,7 +18,9 @@ Step 1. For that just write 'python --version' and hit enter
 Step 2. If works then 'django --version', if not works then 
 Step 3: Write 'python -m django --version' 
 
-These three steps will show if they are already installed with the version number or not, If not then a message will popup with this "'django' is not recognized as an internal or external command, operable program or batch file." or "Path of folder: No module named django" warning.
+These three steps will show if they are already installed with the version number or not, If not then a message will popup with this 
+"'django' is not recognized as an internal or external command, operable program or batch file." or "Path of folder: No module named 
+django" warning.
 #######################################################################################################################################
 
 INSTALLATION OF DJANGO:
