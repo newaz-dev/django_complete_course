@@ -1,0 +1,12 @@
+# Virtual environments
+room_01/
+venv_with_direct_python/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
