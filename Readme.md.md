@@ -24,5 +24,13 @@ These three steps will show if they are already installed with the version numbe
 INSTALLATION OF DJANGO:
 
 Global Installation CMD: 'pip install django'
-<!-- Virtual Installation CMD: We will see in the next commit -->
+Virtual Installation CMD:
+ 1. install first "pip install virtualenv" virtual environment setup
+ 2. Create your own room, CMD: "virtualenv 'your_room_name' "
+    Example--------------------> "virtualenv room1" : 
+ 3. Then change directory to ./'your folder path'/ room1/Source/activate ----->If you are using gitbash 
+                             ./'your folder path'/ room1/Source/activate.ps1 ----->If you are using powershell
+                             ./'your folder path'/ room1/Source/activate.bat ----->If you are using command line
 
+ 
+ 
